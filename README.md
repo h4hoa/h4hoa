@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hello, Hanna here👋🏼🔥
 
-<!--
-**h4hoa/h4hoa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Master's student in AI & Analytics at McMaster University with a background in Statistics and Actuarial Science and experience in data science, analytics, and data engineering.
 
-Here are some ideas to get you started:
+I enjoy using data to solve practical problems through statistical modelling, machine learning, and optimization.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technical Skills
+- **Languages:** Python, SQL, R
+- **Data Science & Machine Learning:** pandas, NumPy, scikit-learn, XGBoost
+- **Tools:** Databricks, AWS S3, Streamlit, Git
+
+### Featured Projects
+- **Pizza Delivery Optimization** — An interactive application for exploring delivery-time recommendations and business profitability.
+- **Chronic Heart Disease Risk Analysis** — Statistical modelling using logistic regression and cross-validation.
+- **Customer Ratings Database Design** — A relational database project using SQL.
+
+### Connect
+- [LinkedIn](https://www.linkedin.com/in/dieuhoa-n/)
+- [GitHub](https://github.com/h4hoa)
+
+⚡ Brought to you by Vietnamese Coffee ☕︎, Matcha Latte 🍵🌿, Anime <(´= ⩊ =`)>, Turned-based/Strategic Games 🎮, and Film Photography 📷
+
+
